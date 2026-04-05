@@ -131,7 +131,7 @@ export const ProjectProvider = ({ children }) => {
       {
         id: 5,
         title: "Sustainable Fashion Marketplace",
-        description: "Creating a platform that connects sustainable fashion brands with conscious consumers.",
+        description: "Creating a platform that connects sustainable fashion brands with conscious consumers.Creating a platform that connects sustainable fashion brands with conscious consumers.Creating a platform that connects sustainable fashion brands with conscious consumers.Creating a platform that connects sustainable fashion brands with conscious consumers.Creating a platform that connects sustainable fashion brands with conscious consumers.Creating a platform that connects sustainable fashion brands with conscious consumers.Creating a platform that connects sustainable fashion brands with conscious consumers.Creating a platform that connects sustainable fashion brands with conscious consumers.Creating a platform that connects sustainable fashion brands with conscious consumers.Creating a platform that connects sustainable fashion brands with conscious consumers.",
         stage: "Idea Validation",
         industry: "E-commerce",
         requiredSkills: ["Node.js", "React", "MongoDB", "Payment Integration"],
